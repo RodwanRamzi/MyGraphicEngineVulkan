@@ -16,7 +16,7 @@ A modern C++20 / Vulkan 1.3 Physically Based Rendering (PBR) and real-time shado
 ## Controls
 
 - **W / A / S / D:** Move camera
-- **Right Mouse Button + Drag:** Look around
+- **Mouse Drag:** Look around
 - **Left Shift:** Boost camera movement speed
 - **ImGui Panels:** Adjust sun direction, sun intensity, sun/ambient colors, shadow focus, and background compute shaders in real time
 
